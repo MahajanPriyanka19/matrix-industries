@@ -51,7 +51,7 @@ const testimonials = [
 
 export default function Testimonials() {
   return (
-    <section className="py-24 bg-[#070707]">
+    <section className="py-24 bg-[#070707]" id="testimonials">
       <div className="max-w-7xl mx-auto px-6">
 
         <div className="text-center mb-16">

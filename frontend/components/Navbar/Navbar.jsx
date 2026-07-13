@@ -25,8 +25,8 @@ const Navbar = () => {
       animate={{ y: 0 }}
       transition={{ duration: 0.6 }}
       className={`fixed top-0 left-0 w-full z-50 transition-all duration-500 ${scrolled
-          ? "py-3"
-          : "py-6"
+        ? "py-3"
+        : "py-6"
         }`}
     >
       <div className="max-w-7xl mx-auto px-6 flex items-center justify-between">
@@ -157,10 +157,10 @@ backdrop-blur-xl
 
       {menuOpen && (
         <motion.div
-  initial={{ opacity: 0, y: -20 }}
-  animate={{ opacity: 1, y: 0 }}
-  exit={{ opacity: 0 }}
-  className="
+          initial={{ opacity: 0, y: -20 }}
+          animate={{ opacity: 1, y: 0 }}
+          exit={{ opacity: 0 }}
+          className="
 md:hidden
 fixed
 left-5
@@ -173,13 +173,13 @@ bg-black/90
 backdrop-blur-3xl
 p-6
 "
->
-  {navLinks.map((item) => (
-    <a
-      key={item.id}
-      href={item.href}
-      onClick={() => setMenuOpen(false)}
-      className="
+        >
+          {navLinks.map((item) => (
+            <a
+              key={item.id}
+              href={item.href}
+              onClick={() => setMenuOpen(false)}
+              className="
 block
 rounded-xl
 px-5
@@ -190,18 +190,18 @@ transition
 hover:bg-green-500/15
 hover:text-green-400
 "
-    >
-      {item.title}
-    </a>
-  ))}
+            >
+              {item.title}
+            </a>
+          ))}
 
-  <MagneticButton
-    href="#contact"
-    className="mt-6 w-full justify-center bg-green-500 text-black"
-  >
-    Get Quote
-  </MagneticButton>
-</motion.div>
+          <MagneticButton
+            href="#contact"
+            className="mt-6 w-full justify-center bg-green-500 text-black"
+          >
+            Get Quote
+          </MagneticButton>
+        </motion.div>
       )}
     </motion.header>
   );
