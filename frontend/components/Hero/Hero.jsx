@@ -7,8 +7,7 @@ import CountUp from "react-countup";
 import { fadeUp } from "@/lib/animations";
 import ParticleBackground from "./ParticlesBackground";
 import MagneticButton from "../Common/MagneticButton";
-import { motion, useMotionValue, useSpring } from "framer-motion";
-export default function Hero() {
+import { motion, useMotionValue, useSpring } from "framer-motion";export default function Hero() {
   const mouseX = useMotionValue(0);
 const mouseY = useMotionValue(0);
 
@@ -40,6 +39,8 @@ const handleMouseMove = (e) => {
       {/* Background */}
 
       <ParticleBackground />
+
+      
 
       <motion.div
   style={{
